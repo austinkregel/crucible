@@ -38,7 +38,7 @@ jobs:
           # correct @lancedb/lancedb-* native binary via optional dependencies.
           # Cross-installing native optional deps is fragile; this avoids it.
           - target: darwin-arm64
-            os: macos-14
+            os: macos-15
           - target: linux-x64
             os: ubuntu-latest
           - target: win32-x64
